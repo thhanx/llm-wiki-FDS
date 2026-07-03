@@ -1,0 +1,4 @@
+interface:
+  display_name: "LLM Wiki Lint"
+  short_description: "Health-check the local wiki"
+  default_prompt: "Use $llm-wiki-lint to check the FDS wiki for broken links, stale claims, and missing structure."

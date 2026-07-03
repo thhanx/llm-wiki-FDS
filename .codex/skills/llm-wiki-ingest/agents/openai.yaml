@@ -1,0 +1,4 @@
+interface:
+  display_name: "LLM Wiki Ingest"
+  short_description: "Ingest sources into the local wiki"
+  default_prompt: "Use $llm-wiki-ingest to ingest a source from raw/ into the FDS wiki."

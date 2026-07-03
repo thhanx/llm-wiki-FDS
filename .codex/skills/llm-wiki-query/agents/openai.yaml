@@ -1,0 +1,4 @@
+interface:
+  display_name: "LLM Wiki Query"
+  short_description: "Answer questions from the local wiki"
+  default_prompt: "Use $llm-wiki-query to answer a question from the FDS wiki with citations."
